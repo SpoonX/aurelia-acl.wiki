@@ -2,6 +2,9 @@ This document describes the responsibilities and functionalities for aurelia-per
 
 Aurelia-permissions is a module that exposes a set of filters and services, that allow you to verify if the current user has access to the requested action.
 
+## Configuration
+[TBD: e.g. groups and privileges]
+
 ## Services
 [TBD: e.g. `.isAllowed('resource', 'action')`]
 
