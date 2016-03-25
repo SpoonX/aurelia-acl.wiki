@@ -11,6 +11,10 @@ Aurelia-permissions is a module that exposes a set of filters and services, that
 ## Filter
 [TBD: e.g. https://github.com/spoonx/aurelia-auth#making-the-aurelia-router-authentication-aware]
 
+
+## Attribute
+[TBD: e.g. allowed="controller.action"]
+
 ## Integrations
 [TBD: e.g. Router to show / hide pages]
 
